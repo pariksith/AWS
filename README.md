@@ -1,6 +1,6 @@
-# Custom Story Generator
+# CUSTOM  
 
-Custom Story Generator is a cinematic local AI writing app built with Gradio, Hugging Face Transformers, and PyTorch. It turns a short prompt into one of three output styles:
+CUSTOM is a cinematic local AI writing app built with Gradio, Hugging Face Transformers, and PyTorch. It turns a short prompt into one of three output styles:
 
 - Story
 - Poem
