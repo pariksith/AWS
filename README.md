@@ -10,57 +10,6 @@ It turns a short prompt into one of three creative output styles.
 
 The app runs locally, does not require an API key, and can swap Hugging Face text models through environment variables.
 
-## GitHub Definition
-
-Repository name:
-
-```text
-Custom-Story-Generator
-```
-
-Short GitHub description:
-
-```text
-A cinematic local AI writing app that generates stories, poems, and playful rizz lines with Gradio, Hugging Face Transformers, and PyTorch.
-```
-
-Long GitHub about text:
-
-```text
-Custom Story Generator is a browser-based local writing assistant for creative text generation. It provides a cinematic Gradio interface, supports Story, Poem, and Rizz modes, uses Hugging Face Transformers for model inference, and runs without an external API key.
-```
-
-Suggested repository website:
-
-```text
-Add a GitHub Pages, Hugging Face Space, or demo URL after deployment.
-```
-
-Suggested GitHub topics:
-
-```text
-ai-writing
-story-generator
-poem-generator
-rizz-generator
-text-generation
-generative-ai
-local-ai
-offline-ai
-llm
-nlp
-prompt-engineering
-python
-gradio
-huggingface
-transformers
-pytorch
-qwen
-creative-writing
-machine-learning
-open-source
-```
-
 ## Table of Contents
 
 - [GitHub Definition](#github-definition)
