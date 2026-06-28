@@ -109,28 +109,6 @@ Gradio output textbox
 
 ---
 
-## ⚡ Quick Start
-
-**Prerequisites:** Python 3.10+ and a modern browser.
-
-```bash
-# 1 - install dependencies
-pip install -r requirements.txt
-
-# 2 - run the app
-python run_app.py
-```
-
-Open:
-
-```text
-http://127.0.0.1:7860
-```
-
-The app launches on port `7860` by default.
-
----
-
 ## ⚙️ Model Configuration
 
 The generator defaults to a causal language model:
