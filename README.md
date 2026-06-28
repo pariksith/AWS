@@ -1,15 +1,4 @@
----
-title: Custom Story Generator
-emoji: 📖
-colorFrom: red
-colorTo: yellow
-sdk: gradio
-sdk_version: 5.9.1
-app_file: run_app.py
-pinned: false
-license: other
-python_version: "3.10"
----
+
 
 <div align="center">
 
