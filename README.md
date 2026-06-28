@@ -64,9 +64,6 @@ Most small text-generation demos stop at a plain textbox. **Custom Story Generat
 | **Mobile hero** | **Mobile compose** |
 | <img src="captures/screenshots/07-mobile-home.png" width="260" alt="Mobile hero screen"> | <img src="captures/screenshots/08-mobile-compose.png" width="260" alt="Mobile compose screen"> |
 
-🎬 **Recorded walkthrough:** [`captures/videos/story-generator-flow.mp4`](captures/videos/story-generator-flow.mp4)
-
----
 
 ## 🧩 How It Works
 
