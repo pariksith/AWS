@@ -1,4 +1,15 @@
-
+---
+title: Custom Story Generator
+emoji: 📖
+colorFrom: red
+colorTo: yellow
+sdk: gradio
+sdk_version: 5.9.1
+app_file: run_app.py
+pinned: false
+license: other
+python_version: "3.10"
+---
 
 <div align="center">
 
@@ -12,7 +23,7 @@ A local AI writing app built with **Gradio**, **Hugging Face Transformers**, and
 [![Gradio](https://img.shields.io/badge/Gradio-5.9.1-F97316?logo=gradio&logoColor=white)](https://www.gradio.app/)
 [![Transformers](https://img.shields.io/badge/Transformers-Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/docs/transformers)
 [![PyTorch](https://img.shields.io/badge/PyTorch-CPU%2FGPU-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg)](LICENSE)
 
 <img src="captures/screenshots/01-desktop-home.png" alt="Custom Story Generator hero screen" width="900">
 
@@ -241,7 +252,7 @@ Latest captured output:
 
 ## 📜 License
 
-[MIT](LICENSE) - free to use, modify, and distribute.
+[All Rights Reserved](LICENSE) - this project may not be used, copied, modified, redistributed, published, or deployed without prior written permission from the owner. Unauthorized use may result in legal action.
 
 <div align="center">
 
